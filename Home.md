@@ -42,3 +42,6 @@ People who meet the following conditions are not eligible for the risk score:
 * Any prior hospitalisation of heart failure, OR
 * Dispensing of at least one loop diuretic on at least 3 occasions in the last 5 years (they do not need to be consecutive), OR
 * Dispensing of Metolazone in the last 6 months
+
+## Further Data Information:
+<a href = "https://wiki.auckland.ac.nz/display/VIEW/VIEW-PREDICT+Primary+Care+Model">Primary care model input variables</a>
