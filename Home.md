@@ -10,3 +10,35 @@ The co-efficients for ethnicity apply only to the following groups: European, Ma
 ### Socioeconomic Deprivation
 The scale for socioeconomic deprivation is derived from the New Zealand Index of Deprivation; a small area-based measure that combines census data relating to income, home ownership, employment, qualifications, family structure, housing, access to transport and communications. The equations require NZDep to be categorised as quintiles, with 1 being the least deprived and 5 being the most deprived.
 
+## Exclusions
+
+### For Primary Prevention:
+
+People who meet the following conditions are not eligible for the risk score:
+
+**History of CVD**
+* MI / IHD / PTCA / CABG / stroke / TIA / PVD in PREDICT, OR
+* Any prior hospitalisation of antianginal medication (including stroke, TIA, cardiac, cerebral, and peripheral vascular procedures), OR
+* Any prior hospitalisation of haemorrhagic stroke, OR
+* Angina in PREDICT, OR
+* Any prior hospitalisation for angina, OR
+* Dispensing of at least one antianginal medication on at lease 3 occasions in the last 5 years (they dont need to be consecutive)
+
+**Other Ethnicity**
+* Ethnicity is MELAA, Other, or Not Stated
+
+**Type 1 Diabetes**
+* Type 1 diabetes recorded in primary care
+
+**Out of Range Age**
+* Aged < 30 or >74 at time of index assessment
+
+**Poor Renal Function**
+* History of renal dialysis or transplantation
+*Confirmed severe CKD < 30 eGFR 
+
+**History of Heart failure**
+* Any dispensing of loop diurectics in the last 6 months, OR
+* Any prior hospitalisation of heart failure, OR
+* Dispensing of at least one loop diuretic on at least 3 occasions in the last 5 years (they do not need to be consecutive), OR
+* Dispensing of Metolazone in the last 6 months
